@@ -1,10 +1,10 @@
 [gd_resource type="TileSet" load_steps=5 format=3 uid="uid://k22ysxrwx2f2"]
 
-[ext_resource type="Texture2D" uid="uid://dhcb3qk58885y" path="res://Asset/Game/TilesetFloor.png" id="1_locgg"]
-[ext_resource type="Texture2D" uid="uid://c36tdqcnxppm6" path="res://Asset/Game/TilesetWater.png" id="2_2f2kk"]
+[ext_resource type="Texture2D" uid="uid://dhcb3qk58885y" path="res://Asset/Game/Tileset/TilesetFloor.png" id="1_2f2kk"]
+[ext_resource type="Texture2D" uid="uid://c36tdqcnxppm6" path="res://Asset/Game/Tileset/TilesetWater.png" id="2_3iii0"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_2f2kk"]
-texture = ExtResource("1_locgg")
+texture = ExtResource("1_2f2kk")
 0:7/0 = 0
 0:7/0/terrain_set = 0
 0:7/0/terrains_peering_bit/bottom_left_corner = 1
@@ -365,7 +365,7 @@ texture = ExtResource("1_locgg")
 8:11/0/terrains_peering_bit/top_right_corner = 1
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3iii0"]
-texture = ExtResource("2_2f2kk")
+texture = ExtResource("2_3iii0")
 1:7/0 = 0
 1:7/0/terrain_set = 0
 1:7/0/terrain = 0
